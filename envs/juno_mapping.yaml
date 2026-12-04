@@ -15,4 +15,8 @@ dependencies:
   - pyvcf
   - numpy=1.26.*
   - pip:
-    - "--editable=git+https://github.com/RIVM-bioinformatics/juno-library.git@v2.2.2#egg=juno_library"
+      - "numpy==1.26.4"
+      - "pandas==1.5.3"
+      - "pandas-stubs==1.5.3.230321"
+      - "--editable=git+https://github.com/RIVM-bioinformatics/juno-library.git@v2.3.0#egg=juno_library"
+ 
