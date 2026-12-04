@@ -13,6 +13,6 @@ dependencies:
   - python=3.11.*
   - setuptools=79.*
   - pyvcf
-  - numpy=1.26.4
+  - numpy=1.26.*
   - pip:
     - "--editable=git+https://github.com/RIVM-bioinformatics/juno-library.git@v2.2.2#egg=juno_library"
