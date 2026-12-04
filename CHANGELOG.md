@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.9](https://github.com/RIVM-bioinformatics/juno-mapping/compare/v0.4.8...v0.4.9) (2026-12-04)
+
+
+### Bug Fixes
+
+* numpy version ([b82848d](https://github.com/RIVM-bioinformatics/juno-mapping/commit/b82848dc1bc0decc49ee3ec89fbdf53d2fb9e283))
+
 ## [0.4.8](https://github.com/RIVM-bioinformatics/juno-mapping/compare/v0.4.7...v0.4.8) (2026-01-19)
 
 
