@@ -100,7 +100,7 @@ then
         -i "${input_dir}" \
         -o "${output_dir}" \
         -s "${SPECIES}" \
-        #--prefix "/mnt/db/juno/sing_containers" \
+        --prefix "/mnt/db/juno/sing_containers" \
         -tl 600
 
         result=$?
@@ -110,7 +110,7 @@ else
         -i "${input_dir}" \
         -o "${output_dir}" \
         -s "${SPECIES}" \
-        #--prefix "/mnt/db/juno/sing_containers" \
+        --prefix "/mnt/db/juno/sing_containers" \
         -ex "${EXCLUSION_FILE}" \
         -tl 600
 
