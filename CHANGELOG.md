@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.4.10](https://github.com/RIVM-bioinformatics/juno-mapping/compare/v0.4.9...v0.4.10) (2026-12-04)
+
+
+### Bug Fixes
+
+* try without prefix ([8953c0b](https://github.com/RIVM-bioinformatics/juno-mapping/commit/8953c0b9fde17c9e93d345ed293ce99afd32d08a))
+* undo prefix removal ([94d99b8](https://github.com/RIVM-bioinformatics/juno-mapping/commit/94d99b89af431c3ad13f154d3e68815b05a3f6d1))
+* upgrade juno library version and pin numpy and pandas pip versions ([2c2eb41](https://github.com/RIVM-bioinformatics/juno-mapping/commit/2c2eb414c5a68a116ca9aa2162623bc796067bf2))
+
 ## [0.4.9](https://github.com/RIVM-bioinformatics/juno-mapping/compare/v0.4.8...v0.4.9) (2026-12-04)
 
 
